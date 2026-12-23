@@ -3,7 +3,7 @@
 // 大：整個月＋今天清單｜中：大日期＋今天清單｜小：日期＋今天還剩幾項
 // 點小工具會打開網頁版日曆。
 
-const APP_URL = "https://ashley-claude.github.io/my-calendar/";
+const APP_URL = "https://kuo-ashley.github.io/my-calendar/";
 // 只想顯示某些日曆就把名稱填進來，例如 ["我的日曆"]；留空 = 全部
 const ONLY_CALENDARS = [];
 // 不想顯示的日曆（例如生日、節日）
