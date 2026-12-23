@@ -2034,7 +2034,8 @@ document.addEventListener('pointerdown', () => {
 function showGate(msg) {
   const g = $('#gate');
   g.hidden = false;
-  g.innerHTML = `<div class="gate-card"><p class="big">我的日曆</p><p>${esc(msg)}</p><button class="btn primary" style="height:46px;padding:0 26px;font-size:16px" id="signin">連接 Google 日曆</button></div>`;
+  g.innerHTML = `<div class="gate-card"><p class="big">我的日曆</p><p>${esc(msg)}</p><button class="btn" style="height:42px;padding:0 22px" id="signin">連接 Google 日曆</button></div>`;
+  g.querySelector('.gate-card p:not(.big)').insertAdjacentHTML('afterend', `<div class="conn"><input id="conncode" placeholder="貼上連線碼" aria-label="連線碼" autocomplete="off"><button class="btn primary" data-act="save-conn">連線</button></div><p class="gate-or">沒有連線碼時，才用下面的方式</p>`);
   $('#signin').onclick = () => S.tokenClient?.requestAccessToken({ prompt: localStorage.getItem('mycal-signed') ? '' : 'consent' });
 }
 
